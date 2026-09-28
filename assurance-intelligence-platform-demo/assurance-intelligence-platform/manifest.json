@@ -1,0 +1,22 @@
+{
+  "product": "Assurance Intelligence Platform",
+  "version": "0.1.0-demo",
+  "language": "Java 21",
+  "framework": "Spring Boot + Vaadin",
+  "database_demo": "H2",
+  "database_production": "PostgreSQL",
+  "modules": [
+    "dashboard",
+    "data",
+    "analytics",
+    "risk",
+    "investigation",
+    "evidence",
+    "findings",
+    "reports",
+    "users",
+    "roles",
+    "audit"
+  ],
+  "demo_users": 10
+}

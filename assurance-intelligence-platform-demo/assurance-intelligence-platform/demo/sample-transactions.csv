@@ -1,0 +1,11 @@
+transactionNumber,supplierCode,supplierName,invoiceNumber,transactionDate,amount,category,status
+TX-2001,SUP-101,Northstar Services,INV-101,2026-08-03,14000,Maintenance,PAID
+TX-2002,SUP-101,Northstar Services,INV-101,2026-08-03,14000,Maintenance,PAID
+TX-2003,SUP-102,Power Industrial,INV-201,2026-08-04,25000,Electrical,PAID
+TX-2004,SUP-102,Power Industrial,INV-202,2026-08-04,27000,Electrical,PAID
+TX-2005,SUP-102,Power Industrial,INV-203,2026-08-04,29000,Electrical,PAID
+TX-2006,SUP-103,Grid Advisory,INV-301,2026-08-08,120000,Consulting,PAID
+TX-2007,SUP-103,Grid Advisory,INV-302,2026-08-11,10000,Consulting,PAID
+TX-2008,SUP-104,Metro Logistics,INV-401,2026-08-15,18500,Logistics,PAID
+TX-2009,SUP-104,Metro Logistics,INV-402,2026-08-18,20500,Logistics,PAID
+TX-2010,SUP-105,Facility Partners,INV-501,2026-08-23,18000,Facilities,PAID

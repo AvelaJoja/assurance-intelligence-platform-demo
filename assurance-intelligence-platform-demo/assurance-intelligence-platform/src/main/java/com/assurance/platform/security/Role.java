@@ -1,0 +1,6 @@
+package com.assurance.platform.security;
+
+public enum Role {
+    OWNER, PLATFORM_ADMIN, ASSURANCE_ADMIN, AUDIT_MANAGER, AUDITOR,
+    INVESTIGATOR, MANAGEMENT, DATA_ENGINEER, SECURITY_ADMIN, READ_ONLY
+}
